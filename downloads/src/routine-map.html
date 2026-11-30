@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Routine Map</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+.cols { display: flex; gap: 16px; margin-top: 8px; }
+.col { flex: 1; }
+.step { display: flex; align-items: center; gap: 10px; border: 1px solid rgba(26,20,16,0.14); border-radius: 9px; background: #FFFFFF; padding: 9px 12px; margin-bottom: 6px; }
+.step .n { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 14pt; color: #B8924A; width: 22px; }
+.step .line { flex: 1; border-bottom: 1px dashed rgba(26,20,16,0.25); height: 14px; }
+.wait { font-size: 8.5pt; color: #7A6490; padding: 1px 0 4px 32px; }
+.rules { display: flex; gap: 12px; }
+.rules .card { flex: 1; }
+.rules p { margin: 0 0 9px; color: #7A6A5A; }
+</style></head><body>
+<div class="thread"></div>
+<header><div class="brand"><img src="../../favicon.svg" alt="">Zorya</div><div style="font-size:9pt;color:#7A6A5A">Printable companion</div></header>
+<h1>Your routine map</h1>
+<p class="lede">Lay out your morning and evening steps in order, and mark the pauses between them. Layers that go on too soon can ball up or sting, so the gaps matter as much as the products.</p>
+<div><span class="field">Name or nickname</span><span class="field">Date</span></div>
+
+<div class="cols">
+  <div class="col">
+    <div class="section-title">Morning</div>
+    <div class="step"><span class="n">1</span><span class="line"></span></div>
+    <div class="wait">Pause before the next step</div>
+    <div class="step"><span class="n">2</span><span class="line"></span></div>
+    <div class="wait">Pause before the next step</div>
+    <div class="step"><span class="n">3</span><span class="line"></span></div>
+    <div class="wait">Pause before the next step</div>
+    <div class="step"><span class="n">4</span><span class="line"></span></div>
+  </div>
+  <div class="col">
+    <div class="section-title">Evening</div>
+    <div class="step"><span class="n">1</span><span class="line"></span></div>
+    <div class="wait">Pause before the next step</div>
+    <div class="step"><span class="n">2</span><span class="line"></span></div>
+    <div class="wait">Pause before the next step</div>
+    <div class="step"><span class="n">3</span><span class="line"></span></div>
+    <div class="wait">Pause before the next step</div>
+    <div class="step"><span class="n">4</span><span class="line"></span></div>
+  </div>
+</div>
+
+<div class="section-title">Your rules for each product</div>
+<div class="rules">
+  <div class="card"><p>Product</p><p>Date I started it</p><p>Wait before the next layer</p><p>How my skin responded</p></div>
+  <div class="card"><p>Product</p><p>Date I started it</p><p>Wait before the next layer</p><p>How my skin responded</p></div>
+</div>
+
+<div class="section-title">Pick one thing to change this week</div>
+<div class="card" style="min-height:1.1in"><p style="margin:0;color:#7A6A5A">Make one change, and keep it for a full week before judging it.</p></div>
+
+<div class="foot">General guidance, not medical advice. Introduce one new product at a time, and patch test first. For a skin concern or a reaction that does not settle, see a licensed provider. Zorya is a planning app; the app keeps track of timing and warns you about clashing treatments, which this paper map cannot do.</div>
+</body></html>
