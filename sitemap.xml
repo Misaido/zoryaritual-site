@@ -2,4 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://zoryaritual.com/</loc><priority>1.0</priority></url>
   <url><loc>https://zoryaritual.com/privacy.html</loc><priority>0.3</priority></url>
+  <url><loc>https://zoryaritual.com/how-it-works.html</loc><priority>0.8</priority></url>
+  <url><loc>https://zoryaritual.com/resources.html</loc><priority>0.8</priority></url>
+  <url><loc>https://zoryaritual.com/guides/spacing-basics.html</loc><priority>0.6</priority></url>
+  <url><loc>https://zoryaritual.com/guides/sun-protection-basics.html</loc><priority>0.6</priority></url>
+  <url><loc>https://zoryaritual.com/affiliate-disclosure.html</loc><priority>0.3</priority></url>
+  <url><loc>https://zoryaritual.com/contact.html</loc><priority>0.3</priority></url>
 </urlset>

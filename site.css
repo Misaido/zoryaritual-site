@@ -188,3 +188,24 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   body { transition: none; }
 }
+
+/* ---------- Resource pages ---------- */
+.cards { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 8px 0 32px; }
+@media (min-width: 720px) { .cards { grid-template-columns: 1fr 1fr; } }
+.card {
+  display: block; text-decoration: none; color: var(--text);
+  background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+  padding: 22px 24px; transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.card:hover { border-color: var(--gold); transform: translateY(-2px); }
+.card h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; margin: 0 0 8px; }
+.card p { color: var(--muted); margin: 0 0 14px; font-size: 15.5px; }
+.card-cta { color: var(--gold); font-weight: 600; font-size: 14.5px; }
+.cta-box { margin: 28px 0; padding: 18px 22px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+.cta-box p { margin: 0; }
+.cta-box a { color: var(--gold); font-weight: 600; }
+.note, .foot-note { color: var(--muted); font-size: 14.5px; margin-top: 28px; }
+.note a, .foot-note a { color: var(--gold); }
+main ol, main ul { color: var(--muted); padding-left: 22px; line-height: 1.6; }
+main li { margin-bottom: 8px; }
+main li strong { color: var(--text); }

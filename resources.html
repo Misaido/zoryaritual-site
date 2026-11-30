@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free resources | Zorya</title>
+<meta name="description" content="Free printable trackers and plain-language guides from Zorya. No sign-up needed.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://zoryaritual.com/resources.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<meta name="theme-color" content="#FAF7F4">
+
+<!-- Set the theme before first paint so there is no flash. -->
+<script>
+(function () {
+  try {
+    var s = localStorage.getItem('zorya-theme');
+    var d = s || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', d);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+})();
+</script>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">Zorya</a>
+      <div class="nav-right">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"/>
+            <path d="M12 2v2.2M12 19.8V22M4.5 4.5l1.6 1.6M17.9 17.9l1.6 1.6M2 12h2.2M19.8 12H22M4.5 19.5l1.6-1.6M17.9 6.1l1.6-1.6"/>
+          </svg>
+        </button>
+        <a class="nav-link" href="index.html">Back to the site</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="wrap">
+      <h1>Free printables and guides</h1>
+      <p class="lede">Paper tools and plain-language guides for planning your routine. Free, with no sign-up needed.</p>
+
+      <div class="thread" role="presentation"></div>
+
+      <h2>Printables</h2>
+      <div class="cards">
+        <a class="card" href="downloads/weekly-spf-tracker.pdf">
+          <h3>Weekly SPF and skincare tracker</h3>
+          <p>A printable week of sun protection and routine, with room for notes on anything new. Two pages.</p>
+          <span class="card-cta">Download PDF</span>
+        </a>
+        <a class="card" href="downloads/routine-map.pdf">
+          <h3>Routine map</h3>
+          <p>Lay out your morning and evening steps in order, and mark the pauses between them. One page.</p>
+          <span class="card-cta">Download PDF</span>
+        </a>
+      </div>
+
+      <h2>Guides</h2>
+      <div class="cards">
+        <a class="card" href="guides/spacing-basics.html">
+          <h3>Spacing treatments: the general principles</h3>
+          <p>Why timing matters, and the habits that help one step not get in the way of the next.</p>
+          <span class="card-cta">Read the guide</span>
+        </a>
+        <a class="card" href="guides/sun-protection-basics.html">
+          <h3>Sun protection basics</h3>
+          <p>What to look for in a sunscreen, how much to use, and when to reapply.</p>
+          <span class="card-cta">Read the guide</span>
+        </a>
+      </div>
+
+      <p class="note">A paper tool cannot warn you when two treatments clash. Zorya can. <a href="how-it-works.html">See how it works</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="resources.html">Free resources</a>
+        <a href="affiliate-disclosure.html">Affiliate disclosure</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>
