@@ -235,3 +235,6 @@ main li strong { color: var(--text); }
   main .wrap > .foot-note { max-width: 760px; }
   main .wrap > .thread { max-width: none; }
 }
+
+.signoff { margin-top: 28px; }
+.business-note { color: var(--muted); font-size: 13px; margin-top: 18px; opacity: 0.85; }
