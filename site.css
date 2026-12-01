@@ -209,3 +209,13 @@ footer {
 main ol, main ul { color: var(--muted); padding-left: 22px; line-height: 1.6; }
 main li { margin-bottom: 8px; }
 main li strong { color: var(--text); }
+
+/* ---------- Desktop and tablet widths ----------
+   The reading column stays comfortable on wide screens; the navigation and footer
+   use the full width, matching the home page. */
+@media (min-width: 720px) {
+  .wrap { max-width: 760px; padding: 0 32px; }
+}
+@media (min-width: 960px) {
+  .nav .wrap, footer .wrap { max-width: 1120px; padding: 0 48px; }
+}
