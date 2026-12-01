@@ -219,3 +219,19 @@ main li strong { color: var(--text); }
 @media (min-width: 960px) {
   .nav .wrap, footer .wrap { max-width: 1120px; padding: 0 48px; }
 }
+
+/* Content pages use the same full desktop width as the home page. Body text stays in
+   a readable column; the resource cards use the full width. */
+@media (min-width: 960px) {
+  main .wrap { max-width: 1120px; padding: 0 48px; }
+  main .wrap > h1,
+  main .wrap > .lede,
+  main .wrap > h2,
+  main .wrap > p,
+  main .wrap > ol,
+  main .wrap > ul,
+  main .wrap > .note,
+  main .wrap > .cta-box,
+  main .wrap > .foot-note { max-width: 760px; }
+  main .wrap > .thread { max-width: none; }
+}
