@@ -108,12 +108,56 @@
         </li>
       </ul>
 
-      <h2>The app is a separate matter</h2>
+      <h2>The app</h2>
       <p>
-        Zorya the application handles far more than an email address, and it is governed by
-        its own privacy policy rather than this one. That policy is published with the app.
-        The short version, which the app is actually built around: your medical history,
-        questionnaire answers, and photos stay on your device and never reach us.
+        The Zorya app and its website handle more than an email address. These are the
+        services they use, and what each one receives.
+      </p>
+      <ul class="services">
+        <li>
+          <strong>Supabase</strong> hosts the Zorya database, which holds your account and
+          the data you choose to back up and sync.
+        </li>
+        <li>
+          <strong>Fly.io</strong> runs the Zorya server and the Zorya website for the app.
+        </li>
+        <li>
+          <strong>Stripe</strong> handles web payments and subscriptions. Your card details go
+          to Stripe, and we do not see or store them.
+        </li>
+        <li>
+          <strong>RevenueCat</strong> manages subscriptions bought in the mobile apps. Apple and
+          Google process those payments under their own policies.
+        </li>
+        <li>
+          <strong>PostHog</strong> provides product analytics, so we can see which parts of the
+          app people use. Events are linked to your account, and your email address is sent to PostHog with them.
+        </li>
+        <li>
+          <strong>Sentry</strong> receives crash and error reports. Personal information is
+          removed before a report is sent.
+        </li>
+        <li>
+          <strong>Resend</strong> sends account emails, such as verification, password resets and
+          subscription notices.
+        </li>
+        <li>
+          <strong>GitHub</strong> holds the private issue tracker. Bug reports that beta testers
+          send from the app are copied there, including the description and app details.
+        </li>
+        <li>
+          <strong>Expo</strong> builds the app and delivers updates. It receives build and update
+          information from devices, not your account details.
+        </li>
+      </ul>
+      <p>
+        Your medical history, questionnaire answers and photos stay on your device and never
+        reach us. Appointment notes you write in the app are stored on our servers, so please
+        avoid putting health details in them.
+      </p>
+      <p>
+        A full app privacy policy will be published before the app launches, and this page will
+        link to it.
       </p>
 
       <h2>Your rights</h2>
