@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Zorya</title>
+<meta name="description" content="The story behind Zorya, and who runs it.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://zoryaritual.com/about.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<meta name="theme-color" content="#FAF7F4">
+
+<!-- Set the theme before first paint so there is no flash. -->
+<script>
+(function () {
+  try {
+    var s = localStorage.getItem('zorya-theme');
+    var d = s || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', d);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+})();
+</script>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">Zorya</a>
+      <div class="nav-right">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"/>
+            <path d="M12 2v2.2M12 19.8V22M4.5 4.5l1.6 1.6M17.9 17.9l1.6 1.6M2 12h2.2M19.8 12H22M4.5 19.5l1.6-1.6M17.9 6.1l1.6-1.6"/>
+          </svg>
+        </button>
+        <a class="nav-link" href="index.html">Back to the site</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="wrap">
+      <h1>About Zorya</h1>
+      <p class="lede">Zorya is run by Christine Johnson, a sole proprietor based in Sacramento, California.</p>
+
+      <div class="thread" role="presentation"></div>
+
+      <p>I was the girl who learned to apply concealer before I learned to drive.</p>
+
+      <p>By twelve, my acne was bad enough that the teasing followed me everywhere. By the time I was prescribed Retin-A, then Accutane, I'd already learned which products layered, which ones fought each other, and which ones I'd quietly cried over. Skincare wasn't even my first lesson in looking after how I presented. A childhood accident damaged my front teeth, and I spent years in dental treatment as my adult teeth came in. I learned early that taking care of yourself isn't vanity. It's how you put yourself back together.</p>
+
+      <p>Nobody handed me a schedule. So I built one.</p>
+
+      <p>Zorya is the system I needed at twelve, fourteen and twenty: one place to keep your treatments, devices and daily routine in order, so the things that clash get flagged before they do. I'm not a dermatologist, and Zorya is not medical advice. I'm someone who lived it, obsessed over it, and spent years turning trial and error into a schedule I could trust.</p>
+
+      <p>Zorya doesn't tell you what your skin needs. It remembers what you shouldn't have to, flags conflicts while you plan, and keeps your routine moving, so you can spend less time managing it and more time living in it.</p>
+
+      <p>I built Zorya to be the beauty planner I never had. I hope it becomes yours.</p>
+
+      <div class="cta-box">
+        <p><a href="how-it-works.html">See how it works</a> &middot; <a href="contact.html">Get in touch</a></p>
+      </div>
+
+      <p class="foot-note">Zorya is a planning tool. It is not medical advice, a diagnosis, or a substitute for a licensed provider.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="resources.html">Free resources</a>
+        <a href="affiliate-disclosure.html">Affiliate disclosure</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>

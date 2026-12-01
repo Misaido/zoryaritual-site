@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Zorya works | Zorya</title>
+<meta name="description" content="How Zorya plans your professional treatments, devices and daily skincare into one schedule.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://zoryaritual.com/how-it-works.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<meta name="theme-color" content="#FAF7F4">
+
+<!-- Set the theme before first paint so there is no flash. -->
+<script>
+(function () {
+  try {
+    var s = localStorage.getItem('zorya-theme');
+    var d = s || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', d);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+})();
+</script>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">Zorya</a>
+      <div class="nav-right">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"/>
+            <path d="M12 2v2.2M12 19.8V22M4.5 4.5l1.6 1.6M17.9 17.9l1.6 1.6M2 12h2.2M19.8 12H22M4.5 19.5l1.6-1.6M17.9 6.1l1.6-1.6"/>
+          </svg>
+        </button>
+        <a class="nav-link" href="index.html">Back to the site</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="wrap">
+      <h1>How Zorya works</h1>
+      <p class="lede">Zorya is one schedule for your beauty maintenance: professional treatments, at-home devices and daily skincare, planned so they do not get in each other's way.</p>
+
+      <div class="thread" role="presentation"></div>
+
+      <h2>In five steps</h2>
+      <ol>
+        <li><strong>Add what you use.</strong> Choose from a library of treatments, devices and products.</li>
+        <li><strong>Set how often.</strong> Book a treatment once, or set it to recur.</li>
+        <li><strong>See it on the calendar.</strong> Week, month or year view. If two things clash, Zorya tells you while you are still choosing.</li>
+        <li><strong>Check off your routine.</strong> Tick each morning and evening step, with a countdown when something needs to settle before the next layer.</li>
+        <li><strong>Plan events backwards.</strong> Tell Zorya about a wedding, shoot or holiday, and it works out what to start, taper or stop, and when.</li>
+      </ol>
+
+      <h2>A safety net that stays quiet</h2>
+      <p>When two things are scheduled too close together, you get a note, not a wall. Reminders bundle into one nudge, and you choose your quiet hours.</p>
+
+      <h2>Your information</h2>
+      <p>Your medical history stays on your device. The full list of services we use is on our <a href="privacy.html">privacy page</a>.</p>
+
+      <h2>Where we are</h2>
+      <p>Zorya is in early testing. Join the waitlist to hear when the beta opens.</p>
+
+      <div class="cta-box">
+        <p><a href="index.html#waitlist">Join the waitlist</a></p>
+      </div>
+
+      <p class="foot-note">Zorya is a planning tool. It is not medical advice, a diagnosis, or a substitute for a licensed provider.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="resources.html">Free resources</a>
+        <a href="affiliate-disclosure.html">Affiliate disclosure</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>
